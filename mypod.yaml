@@ -1,0 +1,10 @@
+apiversion : v1
+kind : Pod
+metadata: 
+  name: mypod
+spec:
+  containers:
+    - name: nginx-container
+      image: nginx
+      port:
+        -containerport: 80
